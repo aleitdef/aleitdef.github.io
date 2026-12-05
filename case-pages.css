@@ -258,8 +258,8 @@ h1,h2,h3{font-family:"Overused Grotesk",Arial,sans-serif;letter-spacing:0;font-w
 .player-flow-fork{position:absolute;inset:0;display:block;height:auto;pointer-events:none}
 .player-flow-fork::before{content:"";position:absolute;top:50%;left:201px;width:19px;height:0;border:0;border-top:1px solid var(--player-flow-line)}
 .player-flow-fork::after{content:"";position:absolute;top:42px;left:220px;width:0;height:186px;border:0;border-left:1px solid var(--player-flow-line)}
-.player-flow-fork-arrow{position:absolute;top:50%;right:auto;bottom:auto;left:210px;width:auto;height:auto;transform:translate(-50%,-50%);padding:0 1px;background:#fff;color:var(--player-flow-line);font:400 11px/1 Arial,sans-serif}
-.player-flow-fork-arrow::after{content:none;border:0}
+.player-flow-fork span.player-flow-fork-arrow{position:absolute;top:50%;right:auto;bottom:auto;left:210px;width:auto;height:auto;transform:translate(-50%,-50%);padding:0 1px;background:#fff;color:var(--player-flow-line);font:400 11px/1 Arial,sans-serif}
+.player-flow-fork span.player-flow-fork-arrow::after{content:none;display:none;border:0}
 .player-flow-branches{grid-column:2;grid-row:1;position:relative;display:flex;flex-direction:column;gap:9px;box-sizing:border-box;width:100%;min-width:0;padding:0 0 0 14px;overflow:visible;text-align:left}
 .player-flow-branches::before{content:none}
 .player-flow-lane{position:relative;display:flex;align-items:stretch;box-sizing:border-box;flex:none;gap:4px;width:100%;min-width:0;overflow:visible;padding:0;border:0;border-radius:0;background:transparent}
