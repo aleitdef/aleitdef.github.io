@@ -252,7 +252,7 @@ h1,h2,h3{font-family:"Overused Grotesk",Arial,sans-serif;letter-spacing:0;font-w
 .player-flow-scroll:focus-visible{outline:2px solid #bdbdbd;outline-offset:3px}
 .player-flow-board{position:relative;display:grid;grid-template-columns:214px minmax(0,1fr);align-items:center;width:100%}
 .player-flow-entry{grid-column:1;grid-row:1;display:flex;align-items:stretch;justify-content:flex-start;gap:4px;margin:0;box-sizing:border-box}
-.player-flow-entry .player-flow-step{flex:0 0 92px;width:92px;height:84px;min-height:84px;overflow-wrap:anywhere;hyphens:auto}
+.player-flow-entry .player-flow-step{flex:0 0 92px;width:92px;height:84px;min-height:84px;overflow-wrap:normal;hyphens:manual;font-size:10px;line-height:1.2}
 .player-flow-entry .player-flow-arrow,.player-flow-lane .player-flow-arrow{display:grid;place-items:center;position:static;flex:0 0 14px;width:14px;height:auto;margin:0;background:transparent}
 .player-flow-entry .player-flow-arrow::after,.player-flow-lane .player-flow-arrow::after{content:"→";position:static;top:auto;right:auto;bottom:auto;left:auto;width:auto;height:auto;border:0;color:var(--player-flow-line);font:400 18px/1 Arial,sans-serif;transform:none}
 .player-flow-fork{position:absolute;inset:0;display:block;height:auto;pointer-events:none}
@@ -263,7 +263,7 @@ h1,h2,h3{font-family:"Overused Grotesk",Arial,sans-serif;letter-spacing:0;font-w
 .player-flow-lane{position:relative;display:flex;align-items:stretch;box-sizing:border-box;flex:none;gap:4px;width:100%;min-width:0;overflow:visible;padding:0;border:0;border-radius:0;background:transparent}
 .player-flow-lane::before{content:"";position:absolute;top:50%;left:-8px;width:8px;border-top:1px solid var(--player-flow-line)}
 .player-flow-lane::after{content:"→";position:absolute;top:50%;left:-11px;transform:translateY(-50%);background:#fff;color:var(--player-flow-line);font:400 12px/1 Arial,sans-serif}
-.player-flow-lane .player-flow-step{flex:0 0 92px;max-width:none;min-width:0;width:92px;height:84px;min-height:84px;max-height:84px;padding:6px 4px;overflow-wrap:anywhere;word-break:normal;hyphens:manual;font-size:10px;line-height:1.2}
+.player-flow-lane .player-flow-step{flex:0 0 92px;max-width:none;min-width:0;width:92px;height:84px;min-height:84px;max-height:84px;padding:6px 4px;overflow-wrap:normal;word-break:normal;hyphens:manual;font-size:10px;line-height:1.2}
 .player-flow-device-choice{background:#f6f6f6;font-weight:500}
 .player-flow-entry .player-flow-device{position:relative;isolation:isolate;border:0;background:transparent;font-size:10px}
 .player-flow-entry .player-flow-device::before{content:"";position:absolute;z-index:-1;top:50%;left:50%;width:58px;height:58px;border:1px solid #bdbdbd;border-radius:2px;background:#f6f6f6;transform:translate(-50%,-50%) rotate(45deg)}
