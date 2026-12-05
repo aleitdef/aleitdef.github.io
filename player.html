@@ -7,7 +7,7 @@
   <title>Плеер эпох – Копанева Алла</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="case-pages.css?v=20261205-17">
+  <link rel="stylesheet" href="case-pages.css?v=20261205-18">
 </head>
 <body class="portfolio-case player-case" id="top">
   <header class="case-site-header"><a class="case-brand" href="index.html">Копанева Алла</a><nav aria-label="Навигация"><a href="index.html#cases">Кейсы</a><a href="index.html#about">Опыт</a><a href="index.html#contacts">Контакты</a></nav></header>
@@ -121,6 +121,52 @@
     </section>
     <a class="next-case-link" href="fizkult.html"><span>Другой кейс</span><strong>Физкульт <i aria-hidden="true">↗&#xfe0e;</i></strong></a>
   </main>
+  <dialog class="player-video-dialog" aria-label="Просмотр видео">
+    <button class="player-video-dialog-close" type="button" aria-label="Закрыть видео">×</button>
+    <video playsinline controls preload="metadata"></video>
+  </dialog>
+  <script>
+    (() => {
+      const dialog = document.querySelector('.player-video-dialog');
+      const expandedVideo = dialog?.querySelector('video');
+      if (!dialog || !expandedVideo) return;
+
+      const openVideo = (preview) => {
+        const source = preview.querySelector('source')?.src || preview.currentSrc;
+        if (!source) return;
+        expandedVideo.src = source;
+        expandedVideo.muted = false;
+        expandedVideo.loop = false;
+        expandedVideo.currentTime = 0;
+        dialog.showModal();
+        const playPromise = expandedVideo.play();
+        if (playPromise?.catch) playPromise.catch(() => {});
+      };
+
+      document.querySelectorAll('.player-decision-video').forEach((preview) => {
+        preview.tabIndex = 0;
+        preview.setAttribute('role', 'button');
+        preview.setAttribute('aria-label', `${preview.getAttribute('aria-label')}. Открыть видео со звуком`);
+        preview.addEventListener('click', () => openVideo(preview));
+        preview.addEventListener('keydown', (event) => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            openVideo(preview);
+          }
+        });
+      });
+
+      dialog.querySelector('.player-video-dialog-close')?.addEventListener('click', () => dialog.close());
+      dialog.addEventListener('click', (event) => {
+        if (event.target === dialog) dialog.close();
+      });
+      dialog.addEventListener('close', () => {
+        expandedVideo.pause();
+        expandedVideo.removeAttribute('src');
+        expandedVideo.load();
+      });
+    })();
+  </script>
   <footer class="case-site-footer"><span>Копанева Алла · Product Designer</span><a href="#top">Наверх <span class="footer-up-arrow" aria-hidden="true">↑&#xfe0e;</span></a></footer>
 </body>
 </html>
