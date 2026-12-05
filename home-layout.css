@@ -6,7 +6,10 @@
 }
 
 .home-brand {
-  border-radius: 14px !important;
+  height: 48px !important;
+  min-height: 48px !important;
+  box-sizing: border-box;
+  border-radius: 12px !important;
 }
 
 .footer-up-arrow {
@@ -79,7 +82,8 @@
   align-items: center;
   justify-content: center;
   box-sizing: border-box;
-  min-height: 44px;
+  height: 48px;
+  min-height: 48px;
   margin-top: 22px;
   padding: 0 18px;
   border-radius: 12px;
@@ -99,7 +103,8 @@
     width: calc(100% - 36px);
   }
 
-  .home-brand { border-radius: 14px !important; }
+  .home-brand { height: 42px !important; min-height: 42px !important; border-radius: 12px !important; }
+  .experience-more { height: 42px; min-height: 42px; }
   .profile-block { display: block; }
   .profile-photo {
     width: 120px;
