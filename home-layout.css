@@ -59,7 +59,7 @@
 .projects-section > .home-project-player {
   grid-column: 1;
   grid-row: 2;
-  margin-top: clamp(0px, calc(25vw - 31px), 215px) !important;
+  margin-top: clamp(0px, calc(25vw - 31px), 220px) !important;
 }
 
 #about .experience-entry {
