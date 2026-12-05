@@ -1,3 +1,16 @@
+.home-header,
+.home-footer {
+  width: min(1120px, calc(100% - 64px));
+}
+
+.home-shell {
+  width: min(920px, calc(100% - 64px));
+}
+
+.home-brand {
+  border-radius: 7px !important;
+}
+
 .profile-block {
   display: grid;
   grid-template-columns: 184px minmax(0, 1fr);
@@ -14,15 +27,35 @@
 .profile-content { min-width: 0; }
 .profile-description { max-width: 720px; }
 
-@media (min-width: 621px) {
-  .projects-section > .home-project:nth-of-type(2) {
-    margin-top: 50% !important;
-  }
-}
-
 .home-section-title {
   font-size: 34px !important;
   line-height: 1.1 !important;
+}
+
+.projects-section {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+  row-gap: 28px;
+}
+
+.projects-section > .home-section-title {
+  grid-column: 1 / -1;
+  margin-bottom: 0;
+}
+
+.projects-section > .home-project {
+  margin: 0;
+}
+
+.projects-section > .home-project-fizkult {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.projects-section > .home-project-player {
+  grid-column: 1;
+  grid-row: 3;
 }
 
 #about .experience-entry {
@@ -37,11 +70,52 @@
 #about .experience-info p { margin-top: 4px !important; }
 #about .experience-company .company-name { font-size: 25px !important; }
 
+.experience-more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 44px;
+  margin-top: 22px;
+  padding: 0 18px;
+  border-radius: 12px;
+  background: #f2f1ef;
+  color: #2b2b2b;
+  font: 500 14px/1.2 Inter, Arial, sans-serif;
+  text-decoration: none;
+  transition: background-color .2s ease;
+}
+
+.experience-more:hover { background: #e9e7e4; }
+
 @media (max-width: 620px) {
+  .home-header,
+  .home-shell,
+  .home-footer {
+    width: calc(100% - 36px);
+  }
+
+  .home-brand { border-radius: 7px !important; }
   .profile-block { display: block; }
   .profile-photo {
     width: 120px;
     height: 120px;
     margin-bottom: 16px;
   }
+
+  .projects-section {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 32px;
+  }
+
+  .projects-section > .home-project-fizkult {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .projects-section > .home-project-player {
+    grid-column: 1;
+    grid-row: 3;
+  }
 }
+
