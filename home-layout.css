@@ -1,14 +1,17 @@
-.home-header,
-.home-footer {
-  width: min(1120px, calc(100% - 64px));
-}
+.home-header { width: min(920px, calc(100% - 64px)); }
+.home-footer { width: min(1120px, calc(100% - 64px)); }
 
 .home-shell {
   width: min(920px, calc(100% - 64px));
 }
 
 .home-brand {
-  border-radius: 7px !important;
+  border-radius: 10px !important;
+}
+
+.footer-up-arrow {
+  font-family: Inter, Arial, sans-serif;
+  font-variant-emoji: text;
 }
 
 .profile-block {
@@ -55,7 +58,8 @@
 
 .projects-section > .home-project-player {
   grid-column: 1;
-  grid-row: 3;
+  grid-row: 2;
+  margin-top: clamp(0px, calc(25vw - 26px), 220px) !important;
 }
 
 #about .experience-entry {
@@ -95,7 +99,7 @@
     width: calc(100% - 36px);
   }
 
-  .home-brand { border-radius: 7px !important; }
+  .home-brand { border-radius: 10px !important; }
   .profile-block { display: block; }
   .profile-photo {
     width: 120px;
@@ -116,6 +120,7 @@
   .projects-section > .home-project-player {
     grid-column: 1;
     grid-row: 3;
+    margin-top: 0 !important;
   }
 }
 
