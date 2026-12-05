@@ -1,0 +1,47 @@
+.profile-block {
+  display: grid;
+  grid-template-columns: 184px minmax(0, 1fr);
+  align-items: start;
+  gap: 36px;
+}
+
+.profile-photo {
+  width: 184px;
+  height: 184px;
+  margin: 0;
+}
+
+.profile-content { min-width: 0; }
+.profile-description { max-width: 720px; }
+
+@media (min-width: 621px) {
+  .projects-section > .home-project:nth-of-type(2) {
+    margin-top: 50% !important;
+  }
+}
+
+.home-section-title {
+  font-size: 34px !important;
+  line-height: 1.1 !important;
+}
+
+#about .experience-entry {
+  padding-top: 11px !important;
+  padding-bottom: 11px !important;
+}
+
+#about .experience-entry:first-child {
+  padding-top: 4px !important;
+}
+
+#about .experience-info p { margin-top: 4px !important; }
+#about .experience-company .company-name { font-size: 25px !important; }
+
+@media (max-width: 620px) {
+  .profile-block { display: block; }
+  .profile-photo {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 16px;
+  }
+}

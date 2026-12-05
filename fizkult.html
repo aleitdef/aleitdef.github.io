@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Физкульт – редизайн мобильного приложения фитнес-клуба: исследования, архитектура и интерфейсы.">
+  <title>Физкульт – Копанева Алла</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="case-pages.css">
+</head>
+<body class="portfolio-case fizkult-case" id="top">
+  <header class="case-site-header"><a class="case-brand" href="index.html">Копанева Алла</a><nav aria-label="Навигация"><a href="index.html#cases">Кейсы</a><a href="index.html#about">Опыт</a><a href="index.html#contacts">Контакты</a></nav></header>
+  <main class="case-container">
+    <a class="case-return" href="index.html#cases">← Все кейсы</a>
+    <section class="case-opening" aria-labelledby="case-title">
+      <div class="case-opening-grid"><div class="case-opening-copy"><h1 id="case-title">Физкульт</h1><p class="case-deck">Редизайн мобильного приложения сети фитнес-клубов: от исследования существующего опыта до новой структуры и интерфейса всего приложения.</p></div><div class="case-cover-image fizkult-cover-image"><img src="assets/fizkult-frame-9-2x.png" alt="Два экрана редизайна приложения «Физкульт» в мокапах iPhone" width="2160" height="2160"></div></div>
+    </section>
+    <section class="case-chapter" aria-labelledby="fiz-context"><div class="chapter-heading"><h2 id="fiz-context">Контекст и роль</h2></div><div class="chapter-content"><p>«Физкульт» – приложение известной сети фитнес-клубов в Нижнем Новгороде, которым я давно пользуюсь. Я выбрала его для самостоятельного проекта и спроектировала редизайн всего приложения – от структуры разделов до пользовательских сценариев.</p></div></section>
+    <section class="case-chapter" aria-labelledby="fiz-problem-context"><div class="chapter-heading"><h2 id="fiz-problem-context">Проблема</h2></div><div class="chapter-content"><p>В приложении было сложно быстро находить некоторые функции. Для выполнения отдельных задач требовалось больше действий, чем хотелось бы. Это мешало сделать интерфейс удобным и интуитивно понятным.</p></div></section>
+    <section class="case-chapter" aria-labelledby="fiz-research">
+      <div class="chapter-heading"><h2 id="fiz-research">Исследование</h2></div>
+      <div class="method-grid">
+        <article><h3>Отзывы</h3><p>Я проанализировала более 50 отзывов о приложении в App Store. На их основе сформулировала проблему и определила сценарии для дальнейшего изучения.</p></article>
+        <article><h3>Конкурентный анализ и бенчмаркинг</h3><p>Сравнила приложения DDX, NEF и World Class: информационную архитектуру, формулировки, запись на тренировку и дополнительные функции. Поскольку одной из проблем была запись на тренировку, в рамках бенчмаркинга я отдельно сравнила этот сценарий в приложениях DIKIDI и Яндекс.</p></article>
+        <article><h3>Глубинные интервью</h3><p>Провела 5 интервью о задачах и ожиданиях пользователей.</p></article>
+        <article><h3>UX-тест</h3><p>Проверила сценарии в существующем приложении. Участвовали 8 человек: 5 пользователей приложения и 3 человека, которые раньше им не пользовались.</p></article>
+      </div>
+    </section>
+    <section class="case-chapter" aria-labelledby="fiz-findings"><div class="chapter-heading"><h2 id="fiz-findings">Результаты исследования</h2></div><div class="research-outcomes">
+      <article><h3>Поиск загруженности</h3><p>В UX-тесте 4 из 8 участников искали загруженность долго, одному понадобилась подсказка, а 3 нашли информацию сразу. В глубинных интервью 3 из 4 участников обращали внимание на загруженность или искали данные о ней. Один хотел видеть её на главном экране, другой узнал о функции от посетителя клуба.</p></article>
+      <article><h3>Запись на тренировку</h3><p>6 из 8 участников не смогли завершить запись самостоятельно: 5 прекратили поиск из-за затраченного времени, один обратился к сотруднику клуба. Задачу выполнили 2 участника.</p></article>
+      <article><h3>Понятность результата записи</h3><p>Гипотеза о том, что пользователям непонятно, завершилась ли запись, не подтвердилась как общая проблема: 7 из 8 участников сразу нашли информацию о предстоящей тренировке. Один искал её в разделе «Расписание».</p></article>
+      <article><h3>Информация об абонементе</h3><p>Гипотеза о том, что информацию об абонементе сложно найти, не подтвердилась.</p></article>
+      <article><h3>Результаты анализа состава тела</h3><p>3 из 5 участников глубинных интервью хотели бы видеть результаты анализа состава тела в приложении. Сейчас их выдают на бумаге и отслеживают на устройстве, на котором проводится анализ. При переходе в другой клуб результаты не отображаются.</p></article>
+    </div></section>
+    <section class="case-chapter current-interface-chapter" aria-labelledby="fiz-current-interface">
+      <div class="chapter-heading"><h2 id="fiz-current-interface">Текущий интерфейс приложения</h2></div>
+      <section class="current-interface-item" aria-labelledby="current-booking"><div class="current-interface-copy"><h3 id="current-booking">Запись на тренировку</h3><p>Для записи нужно последовательно выбрать клуб, тренера, услугу и дату, переходя между несколькими экранами. Иногда после выбора клуба приложение показывает сообщение «Тренеры отсутствуют», а после выбора услуги – «Нет доступных услуг для онлайн-записи». Также может быть такое, что свободную дату не удаётся найти даже на неделю вперёд. Из-за длинного и непредсказуемого сценария пользователь может не дойти до целевого действия – подтверждения записи.</p></div>
+        <div class="current-flow-board"><ol class="current-flow-strip" aria-label="Сценарий записи на тренировку">
+          <li><a href="assets/fizkult-current-booking-3949.png" target="_blank" rel="noopener" aria-label="Открыть экран активности в полном размере"><img src="assets/fizkult-current-booking-3949.png" alt="Экран активности с кнопкой «Записаться»" loading="lazy"></a></li>
+          <li><a href="assets/fizkult-current-booking-3951.png" target="_blank" rel="noopener" aria-label="Открыть форму записи в полном размере"><img src="assets/fizkult-current-booking-3951.png" alt="Форма персональной записи с выбором клуба, тренера, услуги, даты и времени" loading="lazy"></a></li>
+          <li><a href="assets/fizkult-current-booking-3952.png" target="_blank" rel="noopener" aria-label="Открыть список тренеров в полном размере"><img src="assets/fizkult-current-booking-3952.png" alt="Список тренеров выбранного клуба" loading="lazy"></a></li>
+          <li><a href="assets/fizkult-current-booking-3954.png" target="_blank" rel="noopener" aria-label="Открыть форму с выбранным тренером в полном размере"><img src="assets/fizkult-current-booking-3954.png" alt="Форма персональной записи с выбранным тренером" loading="lazy"></a></li>
+          <li><a href="assets/fizkult-current-booking-3957.png" target="_blank" rel="noopener" aria-label="Открыть выбор даты и времени в полном размере"><img src="assets/fizkult-current-booking-3957.png" alt="Выбор даты и времени тренировки" loading="lazy"></a></li>
+          <li><a href="assets/fizkult-current-booking-3959.png" target="_blank" rel="noopener" aria-label="Открыть форму с выбранной датой в полном размере"><img src="assets/fizkult-current-booking-3959.png" alt="Форма персональной записи с выбранными тренером, датой и временем" loading="lazy"></a></li>
+          <li><a href="assets/fizkult-current-booking-3958.png" target="_blank" rel="noopener" aria-label="Открыть экран выбора услуги в полном размере"><img src="assets/fizkult-current-booking-3958.png" alt="Экран выбора услуги с сообщением «Нет доступных услуг для онлайн-записи»" loading="lazy"></a></li>
+        </ol></div>
+      </section>
+      <section class="current-interface-item" aria-labelledby="current-home"><div class="current-interface-copy"><h3 id="current-home">Главный экран</h3><p>На главном экране нет персональной информации о пользователе: его занимают дополнительные сервисы – заморозка абонемента, клип-карты, тренеры, клубы, QR-код, который не работает, и экран «Активность».</p></div><div class="current-flow-board"><ol class="current-flow-strip" aria-label="Главный экран"><li><a href="assets/fizkult-current-3945.png" target="_blank" rel="noopener" aria-label="Открыть главный экран в полном размере"><img src="assets/fizkult-current-3945.png" alt="Главный экран существующего приложения" loading="lazy"></a></li></ol></div></section>
+      <section class="current-interface-item" aria-labelledby="current-activity"><div class="current-interface-copy"><h3 id="current-activity">Экран активности</h3><p>Прошлые тренировки отображаются как уведомления, а значение маркеров в календаре может быть непонятно новым пользователям. Различается и оформление кнопки «Записаться»: на экране текущего дня без запланированной тренировки она одного цвета, а на экране прошедшей активности – другого, хотя действие остаётся тем же. В этих двух состояниях использованы цвета #F60000 и #FF0000.</p></div><div class="current-flow-board"><ol class="current-flow-strip" aria-label="Два состояния экрана активности"><li><a href="assets/fizkult-current-3922.png" target="_blank" rel="noopener" aria-label="Открыть экран активности без тренировки в полном размере"><img src="assets/fizkult-current-3922.png" alt="Экран активности без запланированной тренировки" loading="lazy"></a></li><li><a href="assets/fizkult-current-3923.png" target="_blank" rel="noopener" aria-label="Открыть экран прошлой активности в полном размере"><img src="assets/fizkult-current-3923.png" alt="Экран прошлой активности с маркерами в календаре" loading="lazy"></a></li></ol></div></section>
+      <section class="current-interface-item" aria-labelledby="current-events"><div class="current-interface-copy"><h3 id="current-events">События</h3><p>В списке событий сразу отображается полный текст каждого описания. Когда событий много, длинные тексты перегружают экран и мешают быстро просматривать список.</p></div><div class="current-flow-board"><ol class="current-flow-strip" aria-label="Экраны событий"><li><a href="assets/fizkult-current-3941.png" target="_blank" rel="noopener" aria-label="Открыть первый экран событий в полном размере"><img src="assets/fizkult-current-3941.png" alt="Событие с длинным текстовым описанием" loading="lazy"></a></li><li><a href="assets/fizkult-current-3942.png" target="_blank" rel="noopener" aria-label="Открыть продолжение экрана событий в полном размере"><img src="assets/fizkult-current-3942.png" alt="Продолжение длинного описания события" loading="lazy"></a></li></ol></div></section>
+      <section class="current-interface-item" aria-labelledby="current-account"><div class="current-interface-copy"><h3 id="current-account">Личный кабинет</h3><p>В личном кабинете нет ясной структуры, а яркие красные иконки перетягивают внимание и не помогают быстро найти нужный раздел без чтения подписи. Абонемент и карта лояльности расположены отдельно друг от друга, поэтому связанные сведения приходится искать в разных местах, а информация об условиях и доступных привилегиях воспринимается разрозненно.</p></div><div class="current-flow-board"><ol class="current-flow-strip" aria-label="Кабинет, программа лояльности и абонемент"><li><a href="assets/fizkult-current-3924.png" target="_blank" rel="noopener" aria-label="Открыть личный кабинет в полном размере"><img src="assets/fizkult-current-3924.png" alt="Личный кабинет существующего приложения" loading="lazy"></a></li><li><a href="assets/fizkult-current-3925.png" target="_blank" rel="noopener" aria-label="Открыть профиль с картой лояльности в полном размере"><img src="assets/fizkult-current-3925.png" alt="Профиль с программой лояльности" loading="lazy"></a></li><li><a href="assets/fizkult-current-3927.png" target="_blank" rel="noopener" aria-label="Открыть экран абонемента в полном размере"><img src="assets/fizkult-current-3927.png" alt="Экран абонемента" loading="lazy"></a></li></ol></div></section>
+      <section class="current-interface-item" aria-labelledby="current-schedule"><div class="current-interface-copy"><h3 id="current-schedule">Расписание</h3><p>В расписании указаны время начала и окончания тренировки, а также её длительность – информация дублируется. Стоимость платных групповых занятий не указана: то, что услуга платная, можно понять только по иконке монет. На одном экране используются три разных шрифта с разными начертаниями и размерами, из-за чего визуальная иерархия выглядит несогласованной.</p></div><div class="current-flow-board"><ol class="current-flow-strip" aria-label="Расписание групповых занятий"><li><a href="assets/fizkult-current-3944.png" target="_blank" rel="noopener" aria-label="Открыть расписание в полном размере"><img src="assets/fizkult-current-3944.png" alt="Расписание групповых занятий" loading="lazy"></a></li></ol></div></section>
+      <section class="current-interface-item" aria-labelledby="current-crowding"><div class="current-interface-copy"><h3 id="current-crowding">Загруженность зала</h3><p>До информации о загруженности клуба пользователю приходится совершать слишком много действий: с главного экрана открыть раздел «Клубы», переключиться с карты на список и выбрать нужный клуб.</p></div><div class="current-flow-board"><ol class="current-flow-strip" aria-label="Путь к информации о загруженности зала"><li><a href="assets/fizkult-current-3945.png" target="_blank" rel="noopener" aria-label="Открыть главный экран в полном размере"><img src="assets/fizkult-current-3945.png" alt="Главный экран с пунктом «Клубы»" loading="lazy"></a></li><li><a href="assets/fizkult-current-3946.png" target="_blank" rel="noopener" aria-label="Открыть карту клубов в полном размере"><img src="assets/fizkult-current-3946.png" alt="Карта клубов" loading="lazy"></a></li><li><a href="assets/fizkult-current-3947.png" target="_blank" rel="noopener" aria-label="Открыть список клубов в полном размере"><img src="assets/fizkult-current-3947.png" alt="Список клубов" loading="lazy"></a></li><li><a href="assets/fizkult-current-3948.png" target="_blank" rel="noopener" aria-label="Открыть карточку клуба в полном размере"><img src="assets/fizkult-current-3948.png" alt="Карточка клуба с информацией о текущем числе посетителей" loading="lazy"></a></li></ol></div></section>
+    </section>
+    <section class="case-chapter" aria-labelledby="fiz-structure">
+      <div class="chapter-heading"><h2 id="fiz-structure">Новая структура приложения</h2></div>
+      <div class="chapter-content architecture-explanation"><p>Поскольку редизайн охватывает всё приложение, одной перерисовки экранов было бы недостаточно. Новая информационная архитектура связывает частые задачи – запись, проверку загруженности и управление абонементом – в понятные разделы и сценарии.</p><p>На основе проведённых исследований я пересобрала информационную архитектуру приложения и User Flow, а затем перешла к прототипам и интерфейсам.</p></div>
+      <div class="user-flow-section">
+        <h3>User Flow записи на тренировку</h3>
+        <div class="booking-flow" role="group" aria-label="Сценарий записи на тренировку">
+          <div class="booking-flow-start">Запись на тренировку</div>
+          <span class="booking-flow-arrow" aria-hidden="true"></span>
+          <div class="booking-flow-decision"><span>Тип занятия?</span></div>
+          <div class="booking-flow-fork" aria-hidden="true"><span></span><span></span></div>
+          <div class="booking-flow-branches">
+            <div class="booking-flow-lane" role="group" aria-label="Групповая запись">
+              <div class="booking-flow-step">Групповая</div>
+              <span class="booking-flow-arrow" aria-hidden="true"></span>
+              <div class="booking-flow-step">Выбор тренировки</div>
+              <span class="booking-flow-arrow" aria-hidden="true"></span>
+              <div class="booking-flow-step">Выбор клуба, тренера и даты</div>
+              <span class="booking-flow-arrow" aria-hidden="true"></span>
+              <div class="booking-flow-step booking-flow-success">Запись на тренировку успешна</div>
+            </div>
+            <div class="booking-flow-lane" role="group" aria-label="Персональная запись">
+              <div class="booking-flow-step">Персональная</div>
+              <span class="booking-flow-arrow" aria-hidden="true"></span>
+              <div class="booking-flow-step">Выбор тренировки</div>
+              <span class="booking-flow-arrow" aria-hidden="true"></span>
+              <div class="booking-flow-step">Выбор клуба, тренера и даты</div>
+              <span class="booking-flow-arrow" aria-hidden="true"></span>
+              <div class="booking-flow-step booking-flow-success">Запись на тренировку успешна</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="case-chapter design-chapter" aria-labelledby="fiz-interface">
+      <div class="chapter-heading"><h2 id="fiz-interface">Редизайн приложения</h2></div>
+      <div class="feature-panel feature-panel-main"><div class="feature-copy"><h3>Сценарий записи на тренировку</h3><p>Проработала последовательный сценарий записи: выбор тренировки, тренера и времени. Добавила понятную обратную связь, чтобы пользователь видел, что запись завершена.</p></div><div class="screen-stage"><video class="case-animation" autoplay muted loop playsinline preload="metadata" aria-label="Анимация сценария записи на тренировку"><source src="assets/fizkult-booking-animation.mp4" type="video/mp4"></video></div></div>
+      <div class="feature-panel feature-panel-home"><div class="screen-stage"><video class="case-animation" autoplay muted loop playsinline preload="metadata" aria-label="Анимация главного экрана приложения «Физкульт»"><source src="assets/fizkult-home-animation.mp4" type="video/mp4"></video></div><div class="feature-copy"><h3>Главный экран</h3><p>Собрала на главной быстрый доступ к тренировкам, записи, загруженности клуба и информации об абонементе.</p></div></div>
+      <div class="feature-panel feature-panel-wide feature-panel-analysis"><div class="feature-copy"><h3>Онбординг и результаты анализа состава тела</h3><p>3 из 5 участников глубинных интервью хотели видеть результаты анализа состава тела в приложении.</p></div><div class="screen-stage"><video class="case-animation" autoplay muted loop playsinline preload="metadata" aria-label="Онбординг и просмотр результатов анализа состава тела"><source src="assets/fizkult-body-analysis-animation.mp4" type="video/mp4"></video></div></div>
+      <div class="feature-panel feature-panel-main feature-panel-activity"><div class="feature-copy"><h3>Смарт-часы и активность</h3><p>Продумала подключение смарт-часов и отображение активности за тренировку в приложении.</p></div><div class="screen-stage"><video class="case-animation" autoplay muted loop playsinline preload="metadata" aria-label="Подключение смарт-часов и просмотр активности за тренировку"><source src="assets/fizkult-activity-animation.mp4" type="video/mp4"></video></div></div>
+    </section>
+    <section class="case-chapter case-outcome" aria-labelledby="fiz-outcome">
+  <div class="chapter-heading"><h2 id="fiz-outcome">Результаты UX-тестирования прототипа</h2></div>
+  <div class="chapter-content">
+    <p class="prototype-test-summary">Прототип протестировали 4 человека. Успехом считалось выполнение цели задания. В 7 из 8 сценариев справились все участники; в задании о клубах – 3 из 4.</p>
+    <div class="prototype-task-groups">
+      <section class="prototype-task-group" aria-labelledby="repeated-tasks"><h3 id="repeated-tasks">Повторные задания</h3><div class="prototype-task-list">
+        <article><div class="prototype-task-copy"><h4>Информация об абонементе</h4><p>Найти статус абонемента, доступные дни заморозки и дату окончания действия.</p></div><div class="prototype-task-result" aria-label="4 из 4 участников справились"><div class="prototype-task-marks" aria-hidden="true"><span></span><span></span><span></span><span></span></div><span>4 из 4</span></div></article>
+        <article><div class="prototype-task-copy"><h4>Загруженность зала</h4><p>Найти текущую загруженность тренажёрного зала.</p></div><div class="prototype-task-result" aria-label="4 из 4 участников справились"><div class="prototype-task-marks" aria-hidden="true"><span></span><span></span><span></span><span></span></div><span>4 из 4</span></div></article>
+        <article><div class="prototype-task-copy"><h4>Запись на тренировку</h4><p>Записаться на тренировку к тренеру.</p></div><div class="prototype-task-result" aria-label="4 из 4 участников справились"><div class="prototype-task-marks" aria-hidden="true"><span></span><span></span><span></span><span></span></div><span>4 из 4</span></div></article>
+        <article><div class="prototype-task-copy"><h4>Предстоящая тренировка</h4><p>Найти информацию о следующей предстоящей тренировке.</p></div><div class="prototype-task-result" aria-label="4 из 4 участников справились"><div class="prototype-task-marks" aria-hidden="true"><span></span><span></span><span></span><span></span></div><span>4 из 4</span></div></article>
+      </div></section>
+      <section class="prototype-task-group" aria-labelledby="new-tasks"><h3 id="new-tasks">Новые задания</h3><div class="prototype-task-list">
+        <article><div class="prototype-task-copy"><h4>Информация о тренере</h4><p>Найти специализацию и опыт работы тренера.</p></div><div class="prototype-task-result" aria-label="4 из 4 участников справились"><div class="prototype-task-marks" aria-hidden="true"><span></span><span></span><span></span><span></span></div><span>4 из 4</span></div></article>
+        <article><div class="prototype-task-copy"><h4>Клубы сети</h4><p>Найти список клубов сети и информацию о другом клубе.</p></div><div class="prototype-task-result" aria-label="3 из 4 участников справились"><div class="prototype-task-marks" aria-hidden="true"><span></span><span></span><span></span><span class="is-empty"></span></div><span>3 из 4</span></div></article>
+        <article><div class="prototype-task-copy"><h4>Подключение смарт-часов</h4><p>Найти, где подключить устройство, и попробовать его подключить.</p></div><div class="prototype-task-result" aria-label="4 из 4 участников справились"><div class="prototype-task-marks" aria-hidden="true"><span></span><span></span><span></span><span></span></div><span>4 из 4</span></div></article>
+        <article><div class="prototype-task-copy"><h4>Анализ состава тела</h4><p>Найти информацию о том, что такое анализ состава тела, записаться на него и узнать свои результаты.</p></div><div class="prototype-task-result" aria-label="4 из 4 участников справились"><div class="prototype-task-marks" aria-hidden="true"><span></span><span></span><span></span><span></span></div><span>4 из 4</span></div></article>
+      </div></section>
+    </div>
+    <p class="prototype-map-legend"><span class="prototype-map-mark" aria-hidden="true"></span>справился <span class="prototype-map-mark is-empty" aria-hidden="true"></span>не справился</p>
+  </div>
+</section>
+    <a class="next-case-link" href="player.html"><span>Следующий кейс</span><strong>Плеер эпох <i aria-hidden="true">↗</i></strong></a>
+  </main>
+  <footer class="case-site-footer"><span>Копанева Алла · Product Designer</span><a href="#top">Наверх ↑</a></footer>
+</body>
+</html>
+
+
+
+

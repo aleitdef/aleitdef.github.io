@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="«Плеер эпох» – концепт музыкального мини-приложения для VK: исследование, механики взаимодействия и дизайн-решения Аллы Копаневой.">
+  <title>Плеер эпох – Копанева Алла</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="case-pages.css">
+</head>
+<body class="portfolio-case player-case" id="top">
+  <header class="case-site-header"><a class="case-brand" href="index.html">Копанева Алла</a><nav aria-label="Навигация"><a href="index.html#cases">Кейсы</a><a href="index.html#about">Опыт</a><a href="index.html#contacts">Контакты</a></nav></header>
+  <main class="case-container">
+    <a class="case-return" href="index.html#cases">← Все кейсы</a>
+    <section class="case-opening" aria-labelledby="player-title">
+
+      <div class="case-opening-grid player-opening-grid">
+
+        <div class="case-cover-image player-cover-image"><img src="assets/player-cover.png" alt="Два экрана «Плеера эпох» в мокапах смартфонов" width="1080" height="1080"></div>
+
+        <div class="case-opening-copy"><h1 id="player-title">Плеер эпох</h1><p class="case-deck">Концепт музыкального мини-приложения для VK, в котором устройства разных эпох задают способ взаимодействия с музыкой.</p></div>
+
+      </div>
+
+    </section>
+
+    <section class="case-chapter" aria-labelledby="player-context">
+      <div class="chapter-heading"><h2 id="player-context">Контекст и роль</h2></div>
+      <div class="chapter-content"><p>«Плеер эпох» – концепт музыкального мини-приложения для VK, разработанный в рамках Design Camp Pragmatica.</p><p>Проект предполагал свободу визуальных и функциональных решений без заданных продуктовых ограничений и метрик. Основное внимание уделялось оригинальности интерфейса, целостности визуального языка и проработке пользовательского опыта.</p><p>Я отвечала за разработку концепции, проектирование пользовательских сценариев, визуальный дизайн, механики взаимодействия и анимации.</p></div>
+    </section>
+
+    <section class="case-chapter" aria-labelledby="player-task">
+      <div class="chapter-heading"><h2 id="player-task">Задача</h2></div>
+      <div class="chapter-content"><p>Спроектировать музыкальный плеер, объединяющий устройства разных эпох в едином цифровом пространстве.</p><p>Приложение должно было позволить одной части аудитории погрузиться в ностальгию, а другой – познакомиться с эстетикой и особенностями музыкальных устройств прошлого.</p><p>Ключевой задачей стало сохранение баланса между характерными особенностями аналоговых устройств и удобством современных интерфейсов.</p></div>
+    </section>
+
+    <section class="case-chapter" aria-labelledby="player-research">
+      <div class="chapter-heading"><h2 id="player-research">Исследование и формирование концепции</h2></div>
+      <div class="player-research-list">
+        <article><h3>Анализ интерфейсных паттернов</h3><div><p>В процессе работы над концепцией я рассмотрела принципы организации современных музыкальных интерфейсов: управление воспроизведением, навигацию по коллекции, выбор композиций и отображение информации.</p><p>Мне было важно определить, какие паттерны можно переосмыслить без потери функциональности, а какие необходимо сохранить для обеспечения понятного пользовательского опыта.</p></div></article>
+        <article><h3>Изучение музыкальных устройств</h3><div><p>Я изучила конструктивные и визуальные особенности виниловых проигрывателей и кассетных плееров, их механики управления и характерные сценарии использования.</p><p>Особое внимание уделила:</p><ul><li>последовательности действий при выборе и воспроизведении музыки;</li><li>способам взаимодействия с физическими носителями;</li><li>расположению и назначению элементов управления;</li><li>механическим признакам состояния воспроизведения;</li><li>визуальным особенностям устройств разных эпох.</li></ul><p>Полученные наблюдения стали основой для переноса физических механик в цифровой интерфейс.</p></div></article>
+        <article><h3>Выбор дизайн-подхода</h3><div><p>В качестве основного подхода я выбрала функциональный скевоморфизм. Вместо исключительно визуального воспроизведения устройств я решила перенести в цифровую среду и характер их поведения.</p><p>Так сформировалась концепция, в которой каждая эпоха отличается не только визуальным оформлением, но и способом взаимодействия с музыкой.</p></div></article>
+      </div>
+    </section>
+
+    <section class="case-chapter player-flow-chapter" aria-labelledby="player-flow-title">
+      <div class="chapter-heading"><h2 id="player-flow-title">User Flow прослушивания музыки</h2></div>
+      <div class="chapter-content">
+        <p>Питч-контроль помогает выбрать устройство: вместе с ним меняются изображение и описание. Дальше пользователь взаимодействует с музыкой по-разному – в зависимости от выбранного плеера.</p>
+        <div class="player-flow-section">
+          <div class="player-flow" role="group" aria-label="User Flow выбора устройства и прослушивания музыки">
+            <div class="player-flow-start">Открыть мини-приложение</div>
+            <span class="player-flow-arrow" aria-hidden="true"></span>
+            <div class="player-flow-decision"><span>Выбрать устройство</span></div>
+            <div class="player-flow-fork" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="player-flow-branches">
+              <div class="player-flow-lane" role="group" aria-label="Прослушивание на виниловом проигрывателе">
+                <div class="player-flow-step player-flow-device">Винил</div>
+                <span class="player-flow-arrow" aria-hidden="true"></span>
+                <div class="player-flow-step">Выбрать альбом</div>
+                <span class="player-flow-arrow" aria-hidden="true"></span>
+                <div class="player-flow-step">Открыть обложку и список треков</div>
+                <span class="player-flow-arrow" aria-hidden="true"></span>
+                <div class="player-flow-step">Свайпнуть влево – пластинка выкатывается из обложки</div>
+                <span class="player-flow-arrow" aria-hidden="true"></span>
+                <div class="player-flow-step">Переместить иглу к треку</div>
+                <span class="player-flow-arrow" aria-hidden="true"></span>
+                <div class="player-flow-step player-flow-success">Музыка воспроизводится</div>
+              </div>
+              <div class="player-flow-lane" role="group" aria-label="Прослушивание на кассетном плеере">
+                <div class="player-flow-step player-flow-device">Кассета</div>
+                <span class="player-flow-arrow" aria-hidden="true"></span>
+                <div class="player-flow-step">Выбрать альбом</div>
+                <span class="player-flow-arrow" aria-hidden="true"></span>
+                <div class="player-flow-step">Вставить кассету в отсек плеера</div>
+                <span class="player-flow-arrow" aria-hidden="true"></span>
+                <div class="player-flow-step">Нажать Play</div>
+                <span class="player-flow-arrow" aria-hidden="true"></span>
+                <div class="player-flow-step player-flow-success">Музыка воспроизводится</div>
+              </div>
+              <div class="player-flow-lane" role="group" aria-label="Прослушивание на MP3-плеере">
+                <div class="player-flow-step player-flow-device">MP3</div>
+                <span class="player-flow-arrow" aria-hidden="true"></span>
+                <div class="player-flow-step">Выбрать трек</div>
+                <span class="player-flow-arrow" aria-hidden="true"></span>
+                <div class="player-flow-step">Нажать Play на корпусе плеера</div>
+                <span class="player-flow-arrow" aria-hidden="true"></span>
+                <div class="player-flow-step">Переключать треки кнопками вперёд и назад</div>
+                <span class="player-flow-arrow" aria-hidden="true"></span>
+                <div class="player-flow-step player-flow-success">Музыка воспроизводится</div>
+              </div>
+            </div>
+          </div>
+          <p class="player-flow-note">Во время прослушивания можно переключить устройство – музыка продолжится без паузы.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="case-chapter" aria-labelledby="player-decisions">
+      <div class="chapter-heading"><h2 id="player-decisions">Дизайн-решения</h2></div>
+      <div class="player-decision-list">
+        <article><h3>Знакомство с концепцией через действие</h3><div><p>Вместо классического онбординга я спроектировала интерактивный экран выбора эпохи. Переключатель, стилизованный под питч-контроль винилового проигрывателя, знакомит пользователя с характером взаимодействия уже при первом запуске приложения.</p><video class="player-decision-video" autoplay muted loop playsinline preload="metadata" aria-label="Переключение устройств с помощью питч-контроля"><source src="assets/player-pitch-control.mp4" type="video/mp4"></video></div></article>
+        <article><h3>Функциональный скевоморфизм</h3><div><p>Музыкальные устройства и носители выступают полноценными элементами интерфейса. Вращение пластинки, положение иглы и движение кассетных катушек передают состояние воспроизведения, заменяя стандартные цифровые индикаторы.</p><p>Это позволяет сохранить визуальную целостность интерфейса и подчеркнуть специфику каждого устройства.</p><video class="player-decision-video" autoplay muted loop playsinline preload="metadata" aria-label="Анимация музыкального устройства и носителя"><source src="assets/player-functional-skeuomorphism.mp4" type="video/mp4"></video></div></article>
+        <article><h3>Воссоздание ритуалов прослушивания</h3><div><p>Вместо стандартного списка композиций я спроектировала коллекцию музыкальных носителей.</p><p>Для начала воспроизведения в режиме винила пользователь выбирает альбом, извлекает пластинку из обложки и вручную перемещает иглу.</p><p>Дополнительные действия предусмотрены намеренно: они являются частью эмоционального опыта и воспроизводят характерные ритуалы взаимодействия с аналоговыми устройствами.</p><div class="player-ritual-screens"><img src="assets/player-dark-6.png" alt="Виниловый проигрыватель с пластинкой и иглой в исходном положении" width="375" height="812" loading="lazy"><img src="assets/player-dark-7.png" alt="Виниловый проигрыватель с иглой, перемещённой к пластинке" width="375" height="812" loading="lazy"></div></div></article>
+        <article><h3>Непрерывность пользовательского опыта</h3><div><p>При переключении между эпохами воспроизведение музыки не прерывается. Пользователь может менять устройство и способ управления, сохраняя текущий контекст прослушивания.</p><video class="player-decision-video" autoplay muted loop playsinline preload="metadata" aria-label="Переключение устройства без прерывания воспроизведения"><source src="assets/player-continuous-playback.mp4" type="video/mp4"></video></div></article>
+        <article><h3>Светлая и тёмная тема приложения</h3><div><p>Также я предусмотрела возможность переключения между светлой и тёмной темами без изменения структуры интерфейса и логики управления.</p><video class="player-decision-video" autoplay muted loop playsinline preload="metadata" aria-label="Переключение между светлой и тёмной темами"><source src="assets/player-light-dark-theme.mp4" type="video/mp4"></video></div></article>
+        <article><h3>Функциональные анимации</h3><div><p>Анимации стали частью механики взаимодействия. Они имитируют физические свойства объектов, обеспечивают обратную связь и визуально связывают этапы пользовательского сценария.</p></div></article>
+      </div>
+    </section>
+
+    <section class="case-chapter" aria-labelledby="player-result">
+      <div class="chapter-heading"><h2 id="player-result">Результат</h2></div>
+      <div class="chapter-content"><p>Разработан концепт музыкального приложения, объединяющий эстетику аналоговых устройств, современные интерфейсные паттерны и нестандартные механики взаимодействия.</p><p>Основной особенностью проекта стало использование физических свойств музыкальных устройств в качестве функциональных элементов цифрового интерфейса.</p><p>По итогам Design Camp проект был отмечен среди лучших работ.</p></div>
+    </section>
+    <a class="next-case-link" href="fizkult.html"><span>Другой кейс</span><strong>Физкульт <i aria-hidden="true">↗</i></strong></a>
+  </main>
+  <footer class="case-site-footer"><span>Копанева Алла · Product Designer</span><a href="#top">Наверх ↑</a></footer>
+</body>
+</html>

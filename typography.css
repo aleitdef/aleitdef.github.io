@@ -1,0 +1,153 @@
+@font-face{font-family:"Overused Grotesk";src:url("assets/fonts/OverusedGrotesk-VF.woff2") format("woff2");font-weight:300 900;font-style:normal;font-display:swap}
+:root{--sans:"Overused Grotesk",sans-serif;--display:"Overused Grotesk",sans-serif;--mono:"Overused Grotesk",sans-serif;--paper:#fff;--ink:#20201f;--muted:#76736f;--line:#e7e5e2;--accent:#d56b57}
+body,button,input,textarea,select,h1,h2,h3,h4{font-family:"Overused Grotesk",sans-serif;font-weight:400}
+b,strong{font-weight:500}
+body.home-page{font-family:"Overused Grotesk",sans-serif;background:#fff;color:#20201f}
+.home-header{width:min(760px,calc(100% - 64px));height:54px;margin:18px auto 0;position:relative;top:auto;display:flex;justify-content:space-between;gap:24px}
+.home-brand{height:48px;border-radius:18px;background:#f4f2ef;padding:0 18px;font-size:13px;font-weight:500}
+.home-menu{display:flex;position:static;align-items:center;flex-direction:row;gap:23px;min-width:0;padding:0;background:transparent;border-radius:0;box-shadow:none}
+.home-menu a{font:400 12px "Overused Grotesk",sans-serif;color:#555}
+.home-menu a:hover{color:var(--accent)}
+.home-shell{width:min(760px,calc(100% - 64px));margin:16px auto 0}
+.profile-block{padding-bottom:70px}
+.profile-photo{width:152px;height:152px;border-radius:20px;background:#f0efed;color:#777;margin-bottom:18px;border:0}
+.profile-photo span{font:400 10px/1.5 "Overused Grotesk",sans-serif;letter-spacing:.06em}
+.profile-eyebrow{display:flex;align-items:center;gap:8px;margin:0 0 10px;color:#777;font:500 10px/1.2 "Overused Grotesk",sans-serif;letter-spacing:.09em}
+.profile-eyebrow span{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.profile-block h1{font:500 clamp(38px,5.7vw,50px)/1.04 "Overused Grotesk",sans-serif;letter-spacing:-.055em;margin:0 0 12px;color:#20201f}
+.profile-specialty{display:inline-flex;width:max-content;padding:6px 11px;margin:0 0 12px;border-radius:999px;background:#f2eaf8;color:#56466a;font-size:12px;font-weight:500}
+.profile-description{font-size:15px;line-height:1.6;color:#666;max-width:680px;margin:0 0 20px}
+.soft-button{height:42px;border-radius:14px;background:#f2f1ef;color:#252422;font-size:13px;font-weight:500}
+.soft-button:hover{background:#e9e7e4}
+.home-section{padding-bottom:62px}
+.home-section-title{font:500 16px/1.3 "Overused Grotesk",sans-serif;color:#30302e;margin:0 0 18px;gap:11px}
+.home-section-title:after{background:var(--line)}
+#about .home-section-title:after{display:none}
+.experience-list{border-top:0}
+.experience-entry{padding:15px 0;gap:22px}
+.experience-entry .company-logo{font:500 15px "Overused Grotesk",sans-serif!important;color:#292826}
+.experience-info p{font:400 13px/1.55 "Overused Grotesk",sans-serif;color:#73706c;margin-top:6px}
+.experience-entry time{font:400 10px "Overused Grotesk",sans-serif;color:#8b8884}
+.home-project{margin-bottom:46px}
+.home-project-image{height:380px;border-radius:22px}
+.fitness-cover{background:#e7ece2}
+.cover-heading{font:500 clamp(34px,5vw,50px)/.98 "Overused Grotesk",sans-serif;letter-spacing:-.06em}
+.cover-heading span{font:400 11px "Overused Grotesk",sans-serif;letter-spacing:.035em;color:#716e69}
+.cover-phone{border-radius:26px}
+.player-cover{background:#e9e8ef;border-radius:22px}
+.project-cover-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.cover-index{z-index:2;padding:5px 8px;background:#ffffffd9;border-radius:999px;color:#444}
+.home-project-copy{padding-top:14px;gap:18px}
+.home-project-copy h3{font:500 22px/1.2 "Overused Grotesk",sans-serif;letter-spacing:-.045em;margin:0 0 6px}
+.home-project-copy p{font:400 13px/1.55 "Overused Grotesk",sans-serif;color:#6c6965;margin:0 0 10px;max-width:650px}
+.home-project-tags{font:500 9px "Overused Grotesk",sans-serif;letter-spacing:.04em;color:#8d5a4d;background:#f8eee9;padding:5px 9px;border-radius:999px}
+.text-link{font-size:12px;font-weight:500;white-space:nowrap;text-decoration:underline;text-decoration-color:#db9e8e;text-underline-offset:4px}
+.contact-section{border-top:1px solid var(--line);padding-top:24px}
+.contact-section>p{font-size:14px;color:#6c6965}
+.contact-links{display:flex;flex-direction:column;align-items:flex-start;gap:14px;border-top:0;padding:14px 0}
+.contact-links a{display:flex;flex-direction:column;gap:3px;font-size:14px;color:#292826}
+.contact-links a span{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#8b8884}
+.home-footer{width:min(760px,calc(100% - 64px));font:400 9px "Overused Grotesk",sans-serif;color:#8b8884}
+.case-header{margin-bottom:12px}
+.era-cover{height:auto;min-height:300px;aspect-ratio:1.9;overflow:hidden;border-radius:22px;background:#111;position:relative}
+.era-project-image{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.era-caption{position:absolute;right:18px;top:18px;padding:9px 13px;background:#ffffffdf;border-radius:999px;color:#393633;font:500 9px "Overused Grotesk",sans-serif;letter-spacing:.035em;text-align:center}
+.case-page .home-header{margin-bottom:20px}
+@media(max-width:620px){.home-header{width:calc(100% - 36px);height:48px;margin-top:12px;gap:8px}.home-brand{height:42px;padding:0 12px;font-size:11px}.home-menu{gap:11px}.home-menu a{font-size:10px}.home-shell{width:calc(100% - 36px);margin-top:13px}.profile-photo{width:120px;height:120px;border-radius:18px;margin-bottom:16px}.profile-block{padding-bottom:50px}.profile-block h1{font-size:38px}.profile-description{font-size:14px}.home-section{padding-bottom:48px}.experience-entry{flex-direction:column;gap:5px}.experience-info p{font-size:12px}.experience-entry time{font-size:10px}.home-project{margin-bottom:36px}.home-project-image{height:300px;border-radius:18px}.cover-phone{width:150px;height:260px;right:7%;top:11%;padding:12px}.cover-heading{font-size:30px;left:6%;top:11%}.home-project-copy h3{font-size:19px}.home-project-copy p{font-size:12px}.home-project-tags{font-size:8px}.text-link{font-size:11px}.contact-section{padding-top:20px}.home-footer{width:calc(100% - 36px);font-size:8px}.era-cover{aspect-ratio:1.15}.era-caption{right:10px;top:10px;font-size:8px;padding:7px 9px}}
+
+/* Final portfolio refinements */
+.profile-photo{overflow:hidden;padding:0}
+.profile-photo img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.home-section-title{font-weight:600}
+#about .home-section-title{margin-bottom:6px}
+#about .home-section-title:after{display:block}
+#about .experience-list{border-top:0}
+#about .experience-entry:first-child{padding-top:4px}
+.experience-company{display:flex;align-items:center;gap:10px;min-height:30px;font-size:12px;color:#777}
+.text-link{text-decoration:none}
+.home-footer,.site-footer{background:transparent}
+
+
+.profile-specialty{display:block;width:max-content;padding:0;background:transparent;color:#85817e;font-size:18px;font-weight:400;border-radius:0}
+.experience-company{gap:10px}
+.company-name{font-size:13px;color:#292826}
+.company-name small{font-size:11px;color:#85817e;margin-left:5px}
+.home-footer,.site-footer{background:none!important;background-color:transparent!important;font-family:'Overused Grotesk',sans-serif!important}
+.home-footer *,.site-footer *{font-family:'Overused Grotesk',sans-serif!important}
+
+
+body,body *{font-family:'Overused Grotesk',sans-serif!important}
+.home-footer,.site-footer,.home-footer::before,.site-footer::before{background:transparent!important;background-color:transparent!important}
+
+
+#contacts,.contact-section{background:transparent!important;background-color:transparent!important}
+#contacts::before,#contacts::after{background:transparent!important}
+
+
+/* Type system: Overused Grotesk for headings, Inter for supporting text */
+body,body *{font-family:Inter,Arial,sans-serif!important}
+h1,h2,h3,h4,h5,h6,.home-section-title,.cover-heading{font-family:'Overused Grotesk',Arial,sans-serif!important}
+
+
+#about .experience-entry .company-logo{font-family:Inter,Arial,sans-serif!important}
+
+
+.home-footer,.site-footer,.home-footer *,.site-footer *{font-family:Inter,Arial,sans-serif!important}
+.case-block-heading{font-family:'Overused Grotesk',Arial,sans-serif!important}
+
+/* Homepage refinements from review comments */
+.profile-description{font-family:Inter,Arial,sans-serif!important;font-size:16px!important;letter-spacing:-.01em;line-height:1!important;color:#85817e!important}
+.profile-specialty{color:#85817e!important}
+.home-section-title{font-size:20px!important}
+.experience-info p{font-family:Inter,Arial,sans-serif!important;font-size:16px!important;line-height:1.4!important}
+.experience-company .company-name,.experience-company .company-name small{font-family:Inter,Arial,sans-serif!important;font-size:15px!important;font-weight:400!important}
+.experience-company .company-name small{color:inherit!important}
+.contact-section{border-top:0!important}
+
+/* Shared body rhythm and wider portfolio layout */
+.home-shell,.home-header,.home-footer{width:min(1120px,calc(100% - 64px))}
+.home-shell p{font-family:Inter,Arial,sans-serif!important;font-size:16px!important;letter-spacing:-.01em;line-height:1.2!important}
+.profile-description{line-height:1.2!important}
+.home-section-title,.home-project-copy h3{font-size:25px!important;font-weight:500!important}
+@media(max-width:620px){.home-shell,.home-header,.home-footer{width:calc(100% - 36px)}}
+
+/* Project index: paired square covers */
+.projects-section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;row-gap:22px;align-items:start}
+.projects-section>.home-section-title{grid-column:1/-1}
+.projects-section>.home-project{min-width:0;margin:0}
+.projects-section .home-project-image{width:100%;height:auto;aspect-ratio:1/1}
+.projects-section .fitness-cover{background:#fff}
+.projects-section .fitness-cover .project-cover-image{inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transform:none}
+.projects-section .home-project-copy{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:16px 2px 0}
+.projects-section .home-project-copy>div{width:100%}
+.projects-section .home-project-copy p{max-width:none}
+.projects-section .text-link{margin-top:0}
+@media(max-width:620px){.projects-section{grid-template-columns:1fr;row-gap:30px}.projects-section>.home-project{width:100%}}
+
+/* Final heading and ink colors */
+body,body.home-page,body.case-page-ref{color:#2b2b2b!important}
+body :is(h1,h2,h3,h4,h5,h6),.cover-heading,.case-block-heading{letter-spacing:0!important;color:#2b2b2b!important}
+.home-brand,.soft-button,.approach-row h3,.home-project-image,.home-project-copy h3,.experience-entry .company-logo,.company-name,.contact-links a{color:#2b2b2b!important}
+
+/* Employment type and unified rules */
+.experience-company .company-name,.experience-company .company-name small{font-family:Inter,Arial,sans-serif!important;font-size:15px!important;font-weight:500!important;color:#2b2b2b!important}
+.experience-entry time{font-family:Inter,Arial,sans-serif!important;font-size:15px!important;font-weight:400!important;line-height:1.2!important}
+.experience-company{min-height:0;gap:0}
+.experience-company,.experience-company .company-name{line-height:1.2!important}
+.experience-entry time{padding-top:0!important}
+@media(min-width:621px){.experience-entry{align-items:baseline}}
+.home-section-title:after,.case-block-heading:after{height:1px!important;background:#e7e7e5!important}
+.experience-list,.experience-entry,.home-footer,.section-label,.project-meta,.research-section,.competitor-section,.flows-section,.case-block,.case-meta-grid,.research-list,.insight-list,.decision-list-ref,.case-process,.visual-section,.next-case,.next-project,.contact-foot,.era-cover,.era-note,.approach-row,.contact-placeholder,.question-row,.benchmark-head,.benchmark-row,.era-section-row,.result-tags span{border-top-width:1px!important;border-bottom-width:1px!important;border-color:#e7e7e5!important}
+.soft-button{box-sizing:border-box;height:44px!important;min-height:44px;border-radius:12px!important;display:inline-flex;align-items:center;justify-content:center}
+
+/* Contact addresses match the main body text. */
+.contact-links a{font-family:Inter,Arial,sans-serif!important;font-size:16px!important;font-weight:400!important;letter-spacing:-.01em!important;line-height:1.2!important;color:#2b2b2b!important}
+.contact-links a span{font-size:12px!important;text-transform:none!important}
+.contact-section{border-top:0!important}
+.experience-entry:last-child{border-bottom:0!important}
+.experience-info{flex:1 1 auto;max-width:none;min-width:0}
+.experience-entry time{flex:0 0 auto}
+#about .experience-list{border:0!important}
+.projects-section>.home-section-title::after,#about>.home-section-title::after,#contacts>.home-section-title::after{display:block!important;align-self:center;box-sizing:border-box;height:0!important;border:0!important;border-top:1px solid #e7e7e5!important;background:none!important;transform:none!important}
+
+
