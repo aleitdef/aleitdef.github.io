@@ -6,7 +6,7 @@
 }
 
 .home-brand {
-  border-radius: 10px !important;
+  border-radius: 20px !important;
 }
 
 .footer-up-arrow {
@@ -99,7 +99,7 @@
     width: calc(100% - 36px);
   }
 
-  .home-brand { border-radius: 10px !important; }
+  .home-brand { border-radius: 18px !important; }
   .profile-block { display: block; }
   .profile-photo {
     width: 120px;
